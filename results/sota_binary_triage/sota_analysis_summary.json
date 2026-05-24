@@ -1,0 +1,92 @@
+{
+  "primary_clean_oof_high_recall_operating_point": {
+    "architecture": "EfficientNetV2-S + ASL + high-resolution RGB-thermal",
+    "decision_rule": "fold-specific thresholds calibrated on calibration subset from training fold only",
+    "accuracy": 0.7690476190476191,
+    "balanced_accuracy": 0.7310204081632653,
+    "macro_f1": 0.7368064034730701,
+    "rpw_risk_precision": 0.7298136645962733,
+    "rpw_risk_recall": 0.9591836734693877,
+    "rpw_risk_f1": 0.8289241622574955,
+    "rpw_risk_f2": 0.9024577572964669,
+    "roc_auc": 0.866402332361516,
+    "average_precision": 0.895993840645392,
+    "confusion_matrix_labels": [
+      "Healthy",
+      "RPW-risk"
+    ],
+    "confusion_matrix": [
+      [
+        88,
+        87
+      ],
+      [
+        10,
+        235
+      ]
+    ],
+    "healthy_specificity": 0.5028571428571429,
+    "missed_rpw_risk_cases": 10,
+    "false_alarm_healthy_cases": 87
+  },
+  "threshold_sensitivity_analysis_only": {
+    "best_f2_threshold_if_tuned_on_entire_oof_not_primary": {
+      "threshold": 0.33,
+      "accuracy": 0.7404761904761905,
+      "balanced_accuracy": 0.6902040816326531,
+      "macro_f1": 0.6859543817527011,
+      "rpw_risk_precision": 0.6942857142857143,
+      "rpw_risk_recall": 0.9918367346938776,
+      "rpw_risk_f1": 0.8168067226890756,
+      "rpw_risk_f2": 0.9135338345864662,
+      "tn": 68.0,
+      "fp": 107.0,
+      "fn": 2.0,
+      "tp": 243.0
+    },
+    "best_macro_f1_threshold_if_tuned_on_entire_oof_not_primary": {
+      "threshold": 0.5,
+      "accuracy": 0.7880952380952381,
+      "balanced_accuracy": 0.7710204081632653,
+      "macro_f1": 0.7761556012000648,
+      "rpw_risk_precision": 0.7867647058823529,
+      "rpw_risk_recall": 0.8734693877551021,
+      "rpw_risk_f1": 0.8278529980657641,
+      "rpw_risk_f2": 0.854632587859425,
+      "tn": 117.0,
+      "fp": 58.0,
+      "fn": 31.0,
+      "tp": 214.0
+    },
+    "best_recall_at_least_90_threshold_if_tuned_on_entire_oof_not_primary": {
+      "threshold": 0.33,
+      "accuracy": 0.7404761904761905,
+      "balanced_accuracy": 0.6902040816326531,
+      "macro_f1": 0.6859543817527011,
+      "rpw_risk_precision": 0.6942857142857143,
+      "rpw_risk_recall": 0.9918367346938776,
+      "rpw_risk_f1": 0.8168067226890756,
+      "rpw_risk_f2": 0.9135338345864662,
+      "tn": 68.0,
+      "fp": 107.0,
+      "fn": 2.0,
+      "tp": 243.0
+    },
+    "warning": "The threshold sensitivity table is analysis-only. The primary result should remain the fold-specific calibrated OOF decision."
+  },
+  "comparison_to_previous_resnet_binary_run_from_conversation": {
+    "previous_recall_rpw_risk": 0.8041,
+    "current_recall_rpw_risk": 0.9591836734693877,
+    "previous_missed_risk_cases": 48,
+    "current_missed_risk_cases": 10,
+    "previous_false_alarms": 44,
+    "current_false_alarms": 87,
+    "interpretation": "The new model strongly improves recall and reduces false negatives, at the cost of more false positives and lower specificity."
+  },
+  "publication_recommendation": {
+    "recommended_positioning": "Primary high-recall RPW-risk triage/screening model, not a definitive diagnostic classifier.",
+    "suitable_claim": "High-recall RGB-thermal triage under clean OOF evaluation.",
+    "avoid_claim": "Do not claim fully reliable safety-critical diagnosis or low false-alarm deployment readiness without external validation.",
+    "plant_methods_status": "Much stronger than the previous run for a methodology/feasibility paper, especially if framed around early warning and triage."
+  }
+}

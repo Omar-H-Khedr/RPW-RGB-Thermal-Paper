@@ -1,0 +1,39 @@
+{
+  "repo_url": "https://github.com/Omar-H-Khedr/RPW-RGB-Thermal-Paper.git",
+  "prepared_files": [
+    ".github/workflows/python-syntax.yml",
+    ".gitignore",
+    "CITATION.cff",
+    "README.md",
+    "docs/CODEX_TASKS.md",
+    "docs/DATASET.md",
+    "docs/PUSH_TO_GITHUB.md",
+    "docs/REPRODUCIBILITY.md",
+    "environment.yml",
+    "notebooks/RPW_EfficientNetV2S_SOTA_FIXED.ipynb",
+    "paper/RPW_Plant_Methods_Revised_HighRecall_Triage.docx",
+    "requirements.txt",
+    "results/RPW_SOTA_Binary_Triage_Results.zip",
+    "results/sota_binary_triage/Fig_SOTA_PR.png",
+    "results/sota_binary_triage/Fig_SOTA_ROC.png",
+    "results/sota_binary_triage/Fig_SOTA_confusion_matrix.png",
+    "results/sota_binary_triage/Fig_SOTA_threshold_sensitivity.png",
+    "results/sota_binary_triage/SOTA_analysis_report.md",
+    "results/sota_binary_triage/original/oof_sota_binary_predictions.csv",
+    "results/sota_binary_triage/original/sota_classification_report.txt",
+    "results/sota_binary_triage/original/sota_confusion_matrix.csv",
+    "results/sota_binary_triage/original/sota_fold_thresholds.csv",
+    "results/sota_binary_triage/original/sota_primary_metrics.json",
+    "results/sota_binary_triage/sota_analysis_summary.json",
+    "results/sota_binary_triage/threshold_sensitivity_analysis.csv",
+    "src/train_sota_binary_triage.py"
+  ],
+  "primary_result": {
+    "rpw_risk_recall": 0.9592,
+    "rpw_risk_f2": 0.9025,
+    "roc_auc": 0.8664,
+    "average_precision": 0.896,
+    "missed_rpw_risk_cases": 10,
+    "detected_rpw_risk_cases": 235
+  }
+}

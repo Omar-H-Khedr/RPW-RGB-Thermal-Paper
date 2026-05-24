@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript."
+title: "High-Recall RGB-Thermal Triage for Red Palm Weevil Risk Screening"
+authors:
+  - family-names: "Khedr"
+    given-names: "Omar Hesham"
+  - family-names: "Al-Oufy"
+    given-names: "Affaf Khamis"
+year: 2026
+license: "NOASSERTION"

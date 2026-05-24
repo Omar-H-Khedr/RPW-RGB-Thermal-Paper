@@ -1,0 +1,23 @@
+{
+  "evaluation": "clean_out_of_fold",
+  "architecture": "EfficientNetV2-S + ASL + GELU + HighRes",
+  "thresholding": "fold-specific calibrated on calibration fold (target_recall>=0.9)",
+  "roc_auc": 0.8664023323615161,
+  "average_precision": 0.8959938406453918,
+  "accuracy": 0.7690476190476191,
+  "binary_precision": 0.7298136645962733,
+  "binary_recall": 0.9591836734693877,
+  "binary_f1": 0.8289241622574955,
+  "binary_f2": 0.9024577572964669,
+  "macro_f1": 0.7368064034730701,
+  "confusion_matrix": [
+    [
+      88,
+      87
+    ],
+    [
+      10,
+      235
+    ]
+  ]
+}

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Data and models
+data/
+datasets/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Kaggle / outputs
+/kaggle/
+outputs/
+runs/
+wandb/
+
+# System
+.DS_Store
+Thumbs.db
